@@ -1,0 +1,158 @@
+%% CV - Nidhi Yashavanta
+%% Tailored for: Trinity Mobility - Generative AI Engineer
+%%
+%% Compile with: lualatex main_trinity-mobility.tex
+%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+% Force both first and last name AND section headings to render in moderncv
+% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
+% looks inconsistent with the rest of the blue accent scheme.
+\renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Nidhi Yashavanta - CV},
+    pdfpagemode=FullScreen,
+}
+\usepackage[scale=0.80]{geometry}
+\usepackage{import}
+\usepackage{needspace}
+
+% personal data
+\name{Nidhi}{Yashavanta}
+\address{Electronic City, Bengaluru, Karnataka, India}{}{}
+\phone[mobile]{+91 9449265130}
+\email{nidhiyashwanth007@gmail.com}
+\extrainfo{\href{https://linkedin.com/in/nidhiyashwanth}{LinkedIn}, \href{https://github.com/nidhiyashwanth}{GitHub}, \href{https://nidhiyashwanth.com}{Portfolio}}
+
+\begin{document}
+
+\makecvtitle
+
+% ============================================================
+%     PROFILE STATEMENT
+% ============================================================
+
+\vspace{6pt}
+\small{Software Development Engineer with hands-on experience building Generative AI applications powered by LLMs, RAG pipelines, and vector databases. Currently designing an AI-first platform strategy at Selling.com, where I have built an automated RAG enrichment system that transforms unstructured chat logs into structured vector chunks and enforces strict JSON schemas for downstream AI agents. Previously built an agentic AI platform at Yudu Robotics using Agent-to-Agent (A2A) and Model Context Protocol (MCP) patterns for autonomous tool orchestration. Owns GenAI features end-to-end: prompt engineering, backend integration, and production deployment.}
+
+% ============================================================
+%     CORE COMPETENCIES
+% ============================================================
+
+\section{Core Competencies}
+\vspace{1pt}
+\begin{itemize}
+
+\item \textbf{Generative AI \& LLM Application Development}: Building and integrating LLM-powered applications, prompt engineering, prompt templates, and response optimization for structured outputs
+
+\item \textbf{RAG \& Vector Databases}: Designing RAG pipelines, chunking and embedding strategies, retrieval accuracy tuning with Pinecone, Weaviate, and Chroma
+
+\item \textbf{Agentic AI Frameworks}: LangChain; Agent-to-Agent (A2A) and Model Context Protocol (MCP) architectures for autonomous, multi-step tool orchestration
+
+\item \textbf{Backend \& API Integration}: Python, FastAPI, Node.js, NestJS; integrating LLMs with APIs, databases, and enterprise systems
+
+\item \textbf{AI Observability \& Cloud AI}: LangSmith, OpenAI/Anthropic Claude APIs, AWS Bedrock, Azure OpenAI, GCP Vertex AI
+
+\item \textbf{Full-Stack Delivery}: ReactJS, Next.js, PostgreSQL, MongoDB, Docker, Kubernetes, CI/CD
+
+\end{itemize}
+
+% ============================================================
+%     PROFESSIONAL EXPERIENCE
+% ============================================================
+
+\section{Professional Experience}
+\vspace{3pt}
+\begin{itemize}
+
+% --- Most Recent Role ---
+\needspace{5\baselineskip}
+\item{\cventry{June 2025--Present}{Software Development Engineer (Gen AI \& Data)}{Selling.com}{Remote (Newton, MA, USA)}{}{\vspace{1pt}
+\begin{itemize}
+    \item Designing an AI-first platform strategy, building Generative AI applications and Agentic AI workflows to personalize user experiences across a 400M+ user/company database
+    \item Implemented an automated RAG enrichment system using LLMs to transform unstructured chat logs into structured JSON vector chunks, improving retrieval accuracy for downstream AI agents
+    \item Engineered a Python pipeline using the Intercom API to ingest and analyze 2,000+ customer conversations, automating identification of knowledge gaps and intent
+    \item Developed complex prompt engineering logic to enforce strict JSON schemas and response optimization, ensuring high-fidelity outputs for production AI workflows
+\end{itemize}}}
+
+\vspace{3pt}
+
+% --- Previous Role ---
+\needspace{5\baselineskip}
+\item{\cventry{Aug 2024--May 2025}{Full Stack Developer}{Yudu Robotics}{Bengaluru, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item Built an Agentic AI interview platform using Python/NestJS, implementing Agent-to-Agent (A2A) and Model Context Protocol (MCP) for autonomous tool usage and enterprise system integration
+    \item Integrated OpenAI's Chain of Thought (CoT) reasoning to rank candidates, ensuring explainable AI decision-making and testable model outputs
+    \item Developed v2 of the AI proctoring system with 40+ endpoints, processing real-time audio/visual data streams for fraud detection
+\end{itemize}}}
+
+\vspace{3pt}
+
+% --- Earlier Role ---
+\needspace{5\baselineskip}
+\item{\cventry{Feb 2024--July 2024}{Software Developer}{Ground0}{Remote}{}{\vspace{1pt}
+\begin{itemize}
+    \item Revamped data flow for 500+ weekly new users using WebSockets and Redux, handling real-time state synchronization
+    \item Optimized CI/CD data pipelines, halving deployment time and accelerating the feedback loop for feature iteration
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     EDUCATION
+% ============================================================
+
+\section{Education}
+\vspace{1pt}
+\begin{itemize}
+
+\item{\cventry{2019--2023}{Bachelor of Engineering in Computer Science and Engineering}{Government Engineering College, Gangavathi (VTU)}{Karnataka, India}{}{\vspace{1pt}
+GPA: 7.5/10. Core CS fundamentals: data structures, algorithms, databases, software engineering.
+}}
+
+\end{itemize}
+
+% ============================================================
+%     LANGUAGES
+% ============================================================
+
+\section{Languages}
+\vspace{1pt}
+\begin{itemize}
+\item English, Hindi, Kannada, Telugu (fluent), French (beginner).
+\end{itemize}
+
+% ============================================================
+%     HONORS AND AWARDS
+% ============================================================
+
+\section{Honors and Awards}
+\vspace{1pt}
+\begin{itemize}
+\item{\textbf{LeetCode} -- 420 problems solved (Python).}
+\item{\textbf{LeetCode} -- Highest contest rating: 1,625.}
+\end{itemize}
+
+% ============================================================
+%     REFERENCES
+% ============================================================
+
+\section{References}
+\vspace{1pt}
+\begin{itemize}
+\item{Available upon request.}
+\end{itemize}
+
+\end{document}

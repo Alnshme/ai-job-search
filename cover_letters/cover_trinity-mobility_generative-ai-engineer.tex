@@ -1,0 +1,51 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cover Letter - Trinity Mobility, Generative AI Engineer
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[]{cover}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\rfoot{Page \thepage \hspace{0pt}}
+\thispagestyle{empty}
+\renewcommand{\headrulewidth}{0pt}
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     TITLE NAME
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\namesection{}{\Huge{Nidhi Yashavanta}}{  \href{mailto:nidhiyashwanth007@gmail.com}{nidhiyashwanth007@gmail.com} | +91 9449265130 |  \urlstyle{same}\href{https://linkedin.com/in/nidhiyashwanth}{LinkedIn}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     MAIN COVER LETTER CONTENT
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\currentdate{\today}
+\lettercontent{Dear Hiring Manager,}
+
+\lettercontent{I am writing to apply for the Generative AI Engineer role at Trinity Mobility. I build production LLM applications: at Selling.com I designed a RAG pipeline that turns raw chat logs into structured, retrievable knowledge, and at Yudu Robotics I built an agentic platform using LangChain plus Agent-to-Agent (A2A) and Model Context Protocol (MCP) patterns for autonomous tool orchestration.}
+
+\lettercontent{Trinity Mobility's trinityIOT platform ingests sensor and event data across a city, and trinityANALYST turns that into applications like predictive policing and citizen engagement tools. That is the same shape of problem I work on: taking messy operational data and making it usable by LLM-driven agents in production. Here is how my experience maps to the role:}
+
+{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont
+\begin{itemize}
+    \item \textbf{RAG pipelines:} Built and shipped an automated RAG enrichment system at Selling.com, converting unstructured chat logs into structured JSON vector chunks to improve retrieval accuracy across a 400M+ record database
+    \item \textbf{Agentic AI frameworks:} Used LangChain to orchestrate LLM workflows, and implemented Agent-to-Agent (A2A) and Model Context Protocol (MCP) patterns at Yudu Robotics for autonomous, multi-step tool usage. I have not worked hands-on with LangGraph or CrewAI, but the underlying orchestration concepts (state management, tool routing, multi-agent handoff) transfer directly
+    \item \textbf{Prompt engineering \& response optimization:} Wrote prompt logic that enforces strict JSON schemas and output constraints, so downstream AI agents receive consistent, high-fidelity data
+    \item \textbf{Backend integration:} Built Python pipelines against the Intercom API and NestJS services with 40+ endpoints, integrating LLMs with production APIs and databases
+\end{itemize}\par}
+\vspace{6pt}
+
+\lettercontent{I work best owning a problem end to end, from prompt design through deployment, in teams that move fast and iterate through experimentation. At Trinity Mobility I would bring that same ownership to the GenAI workstream: shipping RAG and agent architectures quickly and staying accountable for how they perform once they hit production traffic.}
+
+\lettercontent{I look forward to hearing from you.}
+
+\begin{flushright}
+\closing{Kind regards,}
+
+\signature{Nidhi Yashavanta}
+\end{flushright}
+\end{document}
