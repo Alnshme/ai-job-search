@@ -1,0 +1,162 @@
+%% CV - Nidhi Yashavanta
+%% Tailored for: Generative AI Engineer, Hewlett Packard Enterprise (Bengaluru)
+%%
+%% Compile with: lualatex main_hpe.tex
+%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+% Force both first and last name AND section headings to render in moderncv
+% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
+% looks inconsistent with the rest of the blue accent scheme.
+\renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\usepackage{needspace}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Nidhi Yashavanta - CV},
+    pdfpagemode=FullScreen,
+}
+\usepackage[scale=0.80]{geometry}
+\usepackage{import}
+
+% personal data
+\name{Nidhi}{Yashavanta}
+\address{Electronic City, Bengaluru, Karnataka, India}{}{}
+\phone[mobile]{+91 9449265130}
+\email{nidhiyashwanth007@gmail.com}
+\extrainfo{\href{https://linkedin.com/in/nidhiyashwanth}{LinkedIn}, \href{https://github.com/nidhiyashwanth}{GitHub}, \href{https://nidhiyashwanth.com}{Portfolio}}
+
+\begin{document}
+
+\makecvtitle
+
+% ============================================================
+%     PROFILE STATEMENT
+% ============================================================
+
+\vspace{6pt}
+\small{Software Development Engineer with 2+ years building production Generative AI systems, from agentic architectures to RAG pipelines and LLM-powered microservices. Currently engineering Python-based REST pipelines and automated RAG enrichment across a 400M+ record database at Selling.com. Combines hands-on model integration, prompt engineering, and agent orchestration (A2A, MCP) with solid backend engineering (Python, FastAPI, Node.js, REST APIs) and multi-cloud AI deployment (AWS, Azure, GCP). Thrives in fast-paced, experimentation-driven environments as an independent, fast-iterating contributor.}
+
+% ============================================================
+%     CORE COMPETENCIES
+% ============================================================
+
+\section{Core Competencies}
+\vspace{1pt}
+\begin{itemize}
+
+\item \textbf{Generative AI \& Agentic Systems}: Agent-to-Agent (A2A) and Model Context Protocol (MCP) architectures, autonomous tool usage, LangChain, LLM orchestration
+
+\item \textbf{Machine Learning \& Model Integration}: Prompt engineering, Chain of Thought (CoT) reasoning models, structured-output enforcement, RAG pipeline design
+
+\item \textbf{REST APIs \& Microservices}: Python (FastAPI), Node.js (NestJS, Express.js), 40+ endpoint production services, real-time data processing
+
+\item \textbf{NLP \& Conversational AI}: Intent identification and knowledge-gap detection over unstructured chat/conversation data, LLM-driven conversational data structuring
+
+\item \textbf{Cloud AI Platforms}: AWS Bedrock, Azure OpenAI, GCP Vertex AI, Docker, Kubernetes
+
+\item \textbf{Data \& Vector Search}: PostgreSQL, MongoDB, vector databases (Pinecone, Weaviate, Chroma)
+
+\item \textbf{AI Observability \& Tooling}: LangSmith, OpenAI/Anthropic Claude APIs, Claude Code for agentic coding workflows
+
+\end{itemize}
+
+% ============================================================
+%     PROFESSIONAL EXPERIENCE
+% ============================================================
+
+\section{Professional Experience}
+\vspace{3pt}
+\begin{itemize}
+
+% --- Most Recent Role ---
+\item{\cventry{June 2025--Present}{Software Development Engineer (Gen AI \& Data)}{Selling.com}{Remote (Newton, MA, USA)}{}{\vspace{1pt}
+\begin{itemize}
+    \item Design and ship agentic AI workflows and model-driven pipelines that personalize user experiences across a 400M+ user/company database
+    \item Engineered a Python REST pipeline integrating the Intercom API to ingest and analyze 2,000+ customer conversations, automating identification of knowledge gaps and intent (NLP over real conversational data)
+    \item Built an automated RAG enrichment system using LLMs to transform unstructured chat logs into structured JSON vector chunks, improving retrieval accuracy for downstream agents
+    \item Developed prompt engineering logic to enforce strict JSON schemas and output constraints, ensuring high-fidelity, model-generated data for production AI agents
+    \item Use Claude Code as a daily agentic coding tool to accelerate pipeline development and iteration speed
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+% --- Previous Role ---
+\item{\cventry{Aug 2024--May 2025}{Full Stack Developer}{Yudu Robotics}{Bengaluru, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item Built an Agentic AI interview platform using Python/NestJS REST microservices, implementing Agent-to-Agent (A2A) and Model Context Protocol (MCP) for autonomous tool usage
+    \item Integrated OpenAI's Chain of Thought (CoT) and real-time reasoning models to rank candidates, ensuring explainable, model-backed decision-making
+    \item Developed v2 of the AI proctoring system with 40+ REST endpoints, processing real-time audio/visual data streams for fraud detection
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+% --- Earlier Role ---
+\item{\cventry{Feb 2024--July 2024}{Software Developer}{Ground0}{Remote}{}{\vspace{1pt}
+\begin{itemize}
+    \item Revamped data flow for 500+ weekly new users using WebSockets and Redux, handling real-time state synchronization
+    \item Optimized CI/CD data pipelines, halving deployment time and accelerating the feedback loop for feature iteration
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     EDUCATION
+% ============================================================
+
+\needspace{5\baselineskip}
+\section{Education}
+\vspace{1pt}
+\begin{itemize}
+
+\item{\cventry{2019--2023}{Bachelor of Engineering in Computer Science and Engineering}{Government Engineering College, Gangavathi (VTU)}{Karnataka, India}{}{\vspace{1pt}
+GPA: 7.5/10. Core CS fundamentals: data structures, algorithms, databases, software engineering.
+}}
+
+\end{itemize}
+
+% ============================================================
+%     LANGUAGES
+% ============================================================
+
+\section{Languages}
+\vspace{1pt}
+\begin{itemize}
+\item English, Hindi, Kannada, Telugu (fluent), French (beginner).
+\end{itemize}
+
+% ============================================================
+%     HONORS AND AWARDS (optional)
+% ============================================================
+
+\section{Honors and Awards}
+\vspace{1pt}
+\begin{itemize}
+\item{\textbf{LeetCode} -- 420 problems solved (Python).}
+\item{\textbf{LeetCode} -- Highest contest rating: 1,625.}
+\end{itemize}
+
+% ============================================================
+%     REFERENCES
+% ============================================================
+
+\enlargethispage{2\baselineskip}
+\section{References}
+\vspace{1pt}
+\begin{itemize}
+\item{Available upon request.}
+\end{itemize}
+
+\end{document}
