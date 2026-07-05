@@ -105,12 +105,11 @@ Write 5-7 lines that function as an "elevator pitch": a concise, compelling intr
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For AI / Generative AI Engineer roles:**
+> Software Development Engineer with hands-on experience building agentic AI systems and production RAG pipelines, currently designing an AI-first platform strategy at Selling.com across a 400M+ record database. Skilled in Python, LLM orchestration, and prompt engineering to enforce structured, high-fidelity outputs for downstream AI agents. Thrives in fast-paced, experimentation-driven environments, shipping and iterating quickly as an independent contributor.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Full Stack / Backend Engineer roles:**
+> Full Stack Software Engineer with experience across Python/Node.js backends and React/Next.js frontends, having built and shipped production systems from real-time data pipelines to AI-powered platforms. Comfortable owning a problem end-to-end, from database schema design to API development, with a track record of optimizing performance and deployment speed.
 
 ### Core Competencies / Skills Section (Best Practice)
 Reorder and emphasize based on the role. Use bold category labels.

@@ -1,8 +1,7 @@
-%% Example CV - [YOUR_NAME]
+%% Example CV - Nidhi Yashavanta
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
@@ -24,18 +23,18 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Nidhi Yashavanta - CV},
     pdfpagemode=FullScreen,
 }
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Nidhi}{Yashavanta}
+\address{Electronic City, Bengaluru, Karnataka, India}{}{}
+\phone[mobile]{+91 9449265130}
+\email{nidhiyashwanth007@gmail.com}
+\extrainfo{\href{https://linkedin.com/in/nidhiyashwanth}{LinkedIn}, \href{https://github.com/nidhiyashwanth}{GitHub}, \href{https://nidhiyashwanth.com}{Portfolio}}
 
 \begin{document}
 
@@ -46,7 +45,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Software Development Engineer with 2+ years of experience building production Gen AI, agentic AI, and full-stack systems. Currently designing an AI-first platform strategy at Selling.com, leveraging agentic AI workflows and RAG pipelines across a 400M+ record database. Combines strong backend engineering (Python, Node.js, FastAPI) with hands-on LLM orchestration and prompt engineering, plus full-stack delivery experience (React, Next.js, PostgreSQL, MongoDB). Thrives in fast-paced, experimentation-driven environments as an independent, fast-iterating contributor.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -56,15 +55,17 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Agentic AI \& LLM Orchestration}: Agent-to-Agent (A2A) and Model Context Protocol (MCP) architectures, RAG pipelines, prompt engineering for structured outputs, LangChain
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Backend Engineering}: Python, FastAPI, Node.js, NestJS, Express.js, REST API design
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Full-Stack Development}: ReactJS, Next.js, TypeScript, Redux, Tailwind CSS
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Data \& Databases}: PostgreSQL, MongoDB, vector databases (Pinecone, Weaviate, Chroma)
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Cloud \& DevOps}: AWS, Azure, GCP, Docker, Kubernetes, Jenkins/CI-CD
+
+\item \textbf{AI Observability \& Tooling}: LangSmith, OpenAI/Anthropic Claude APIs, Cloud AI services (Bedrock, Azure OpenAI, Vertex AI)
 
 \end{itemize}
 
@@ -77,31 +78,31 @@
 \begin{itemize}
 
 % --- Most Recent Role ---
-\item{\cventry{[YYYY--Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{June 2025--Present}{Software Development Engineer (Gen AI \& Data)}{Selling.com}{Remote (Newton, MA, USA)}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1 - be specific, use numbers where possible]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
-    \item [Achievement or responsibility 4]
+    \item Designing an AI-first platform strategy, leveraging Agentic AI workflows to personalize user experiences across a 400M+ user/company database
+    \item Engineered a Python pipeline utilizing the Intercom API to ingest and analyze 2,000+ customer conversations, automating identification of knowledge gaps and intent
+    \item Implemented an automated RAG enrichment system using LLMs to transform unstructured chat logs into structured JSON vector chunks (Rules, Workflows), significantly improving retrieval accuracy
+    \item Developed complex prompt engineering logic to enforce strict JSON schemas and output constraints, ensuring high-fidelity data generation for downstream AI agents
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Previous Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{Aug 2024--May 2025}{Full Stack Developer}{Yudu Robotics}{Bengaluru, India}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
+    \item Built an Agentic AI interview platform using Python/NestJS, implementing Agent-to-Agent (A2A) and Model Context Protocol (MCP) for autonomous tool usage
+    \item Integrated OpenAI's Chain of Thought (CoT) and real-time reasoning models to rank candidates, ensuring explainable AI decision-making
+    \item Developed v2 of the AI proctoring system with 40+ endpoints, processing real-time audio/visual data streams for fraud detection
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Earlier Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{Feb 2024--July 2024}{Software Developer}{Ground0}{Remote}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
+    \item Revamped data flow for 500+ weekly new users using WebSockets and Redux, handling real-time state synchronization
+    \item Optimized CI/CD data pipelines, halving deployment time and accelerating the feedback loop for feature iteration
 \end{itemize}}}
 
 \end{itemize}
@@ -114,14 +115,8 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
-\vspace{3pt}
-
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2019--2023}{Bachelor of Engineering in Computer Science and Engineering}{Government Engineering College, Gangavathi (VTU)}{Karnataka, India}{}{\vspace{1pt}
+GPA: 7.5/10. Core CS fundamentals: data structures, algorithms, databases, software engineering.
 }}
 
 \end{itemize}
@@ -133,17 +128,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item [Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item [Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}
+\item English, Hindi, Kannada, Telugu (fluent), French (beginner).
 \end{itemize}
 
 % ============================================================
@@ -153,7 +138,8 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Honors and Awards}
 \vspace{1pt}
 \begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item{\textbf{LeetCode} -- 420 problems solved (Python).}
+\item{\textbf{LeetCode} -- Highest contest rating: 1,625.}
 \end{itemize}
 
 % ============================================================

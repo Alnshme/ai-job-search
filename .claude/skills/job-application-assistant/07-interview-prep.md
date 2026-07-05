@@ -10,44 +10,47 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 ## Ready-Made STAR Examples
 
-<!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
+### 1. RAG Enrichment Pipeline (Selling.com) - Gen AI / RAG
+**S:** Selling.com's platform holds a 400M+ user/company database, and 2,000+ unstructured customer conversations (via Intercom) held valuable knowledge that wasn't feeding into the AI agent system.
+**T:** Build a pipeline to ingest, analyze, and convert those chat logs into structured data usable by downstream AI agents.
+**A:** Engineered a Python pipeline using the Intercom API to ingest and analyze the conversations, then built an automated RAG enrichment system using LLMs to transform unstructured logs into structured JSON vector chunks (Rules, Workflows), with prompt engineering to enforce strict JSON schemas.
+**R:** Significantly improved retrieval accuracy for downstream AI agents and automated what had been a manual knowledge-gap identification process.
+**Use for:** "Tell me about a Gen AI/RAG project you built", "How do you handle unstructured data at scale?"
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 2. Agentic AI Interview Platform (Yudu Robotics) - Agentic AI system design
+**S:** Yudu Robotics needed an AI-driven interview platform capable of autonomously evaluating candidates.
+**T:** As Full Stack Developer, build the agentic architecture and integrate reasoning models for candidate ranking.
+**A:** Built the platform in Python/NestJS implementing Agent-to-Agent (A2A) communication and Model Context Protocol (MCP) for autonomous tool usage, and integrated OpenAI's Chain of Thought reasoning to rank candidates with explainable decisions.
+**R:** Delivered an autonomous, explainable AI ranking system.
+**Use for:** "Describe a system you designed from scratch", "Tell me about your agentic AI / multi-agent systems experience"
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 3. Real-Time Data Flow Revamp (Ground0) - Ownership / efficiency improvement
+**S:** Ground0 was onboarding 500+ new users weekly, and the existing data flow struggled with real-time state synchronization.
+**T:** As Software Developer, own the redesign of the data flow.
+**A:** Revamped the data flow using WebSockets and Redux, and separately optimized CI/CD data pipelines to speed up deployment.
+**R:** Handled real-time state synchronization reliably at 500+ weekly users, and halved deployment time, accelerating the team's feedback loop.
+**Use for:** "Tell me about improving a process/pipeline", "Describe a time you worked independently"
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
-
-<!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
+### 4. AI Proctoring Fraud Detection v2 (Yudu Robotics) - Real-time / scale
+**S:** The interview platform's AI proctoring system needed a v2 capable of reliably detecting fraud during live interviews.
+**T:** Build out the expanded system to process real-time audio and visual streams at scale.
+**A:** Developed v2 of the AI proctoring system with 40+ endpoints, processing real-time audio/visual data streams for fraud detection.
+**R:** Delivered a production-scale real-time fraud-detection system supporting the interview platform's core trust guarantee.
+**Use for:** "Tell me about a real-time / high-scale system you built", "How do you approach reliability in production systems?"
 
 ## Common Tough Questions
 
 ### "Why did you leave [previous company]?"
-> [PREPARE YOUR ANSWER - be honest, forward-looking, no negativity about former employer]
+> Each move has been a deliberate step deeper into Gen AI and agentic AI engineering: from general full-stack work at Ground0, to building an agentic AI platform at Yudu Robotics, to a dedicated Gen AI & Data role at Selling.com designing AI-first platform strategy.
 
 ### "You don't have [specific skill/experience]."
-> [PREPARE YOUR ANSWER - acknowledge the gap, bridge to adjacent experience, show willingness to learn]
+> Acknowledge the gap directly, then bridge to the closest adjacent experience (e.g., the RAG/agentic AI systems already shipped), and note a track record of picking up new stacks quickly (comfortable learning a new testing framework or tool within a weekend if a posting calls for it).
 
 ### "Where do you see yourself in 5 years?"
-> [PREPARE YOUR ANSWER - show ambition aligned with the role's growth path]
+> Continuing to deepen expertise in applied Gen AI and agentic AI systems, growing into a role with more architectural ownership over AI platform strategy.
 
 ### "What's your biggest weakness?"
-> [PREPARE YOUR ANSWER - genuine weakness with concrete mitigation strategy]
+> Defaults to autonomous, independent work (consistent with an INTJ self-assessment); mitigates this by proactively looping in collaborators on shared work rather than waiting to be asked.
 
 ### "Why this company specifically?"
 > Customize per company. Must reference: specific projects, company values, market position, or team structure. Never give a generic answer.

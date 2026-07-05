@@ -1,10 +1,7 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Nidhi Yashavanta
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Nidhi Yashavanta, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,68 +10,68 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Name:** Nidhi Yashavanta
+- **Location:** Bengaluru (Electronic City), Karnataka, India (open to remote and to international relocation with visa sponsorship; no existing foreign work visa)
+- **Languages:** English, Hindi, Kannada, Telugu, Beginner French
+- **Status:** Employed - Software Development Engineer (Gen AI & Data) at Selling.com since June 2025, actively open to new opportunities. 30-day notice period.
+- **LinkedIn headline:** "Software Development Engineer (Gen AI & Data) | Agentic AI, RAG, LLM Orchestration"
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Bachelor of Engineering in Computer Science and Engineering** (2019-2023) - Government Engineering College, Gangavathi (VTU), Karnataka, India
+  - GPA: 7.5/10
+  - Topics: Core CS fundamentals - data structures, algorithms, databases, software engineering
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Software Development Engineer (Gen AI & Data)** (June 2025 - Present) - **Selling.com** (Remote, Newton, MA, USA)
+  - Designing an AI-first platform strategy using Agentic AI workflows to personalize user experiences across a 400M+ user/company database
+  - Engineered a Python pipeline using the Intercom API to ingest and analyze 2,000+ customer conversations, automating identification of knowledge gaps and intent
+  - Implemented an automated RAG enrichment system transforming unstructured chat logs into structured JSON vector chunks, improving retrieval accuracy
+- **Full Stack Developer** (Aug 2024 - May 2025) - **Yudu Robotics** (Bengaluru, India)
+  - Built an Agentic AI interview platform (Python/NestJS) implementing Agent-to-Agent (A2A) and Model Context Protocol (MCP) for autonomous tool usage
+  - Integrated OpenAI's Chain of Thought reasoning to rank candidates with explainable AI decisions
+  - Developed v2 of the AI proctoring system (40+ endpoints), processing real-time audio/visual streams for fraud detection
+- **Software Developer** (Feb 2024 - July 2024) - **Ground0** (Remote)
+  - Revamped data flow for 500+ weekly new users using WebSockets and Redux
+  - Optimized CI/CD data pipelines, halving deployment time
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Python, Agentic AI, RAG, LLM Orchestration, Prompt Engineering, LangChain
+- **Secondary:** TypeScript/JavaScript, Node.js, NestJS, FastAPI, ReactJS, Next.js, PostgreSQL, MongoDB
+- **Domain:** Gen AI application engineering, AI agent systems, data pipelines, vector databases (Pinecone, Weaviate, Chroma)
+- **Software:** AWS, Azure, GCP, Docker, Kubernetes, Git, Jenkins, LangSmith, Postman
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- None currently
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- LeetCode: 420 problems solved (Python)
+- LeetCode: Highest contest rating 1,625
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **INTJ** - Strategic, independent, analytical
+- **Decision style** - Fast and iterative
+- **Strengths:** Strong individual contributor; thrives in fast-paced, experimentation-driven environments with quick deployment cycles; collaborates well when needed but prefers autonomous ownership
+- **Growth areas:** Defaults to autonomous work - proactively loops in collaborators on shared efforts rather than only when asked
+- **Thrives in:** Fast-paced environments focused on experimentation and fast deployment; drained by customer-facing work
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Building AI-powered features: LLM integration, agentic AI systems, RAG pipelines
+- Writing clean, well-tested code and shipping exceptional user experiences
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- AI/ML Products
+- FinTech
+- SaaS
+- E-commerce
+- Developer Tools
 
 ### Deal-breakers
-<!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Customer-facing / heavy client-support roles (energy drain)
+- None else identified currently
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

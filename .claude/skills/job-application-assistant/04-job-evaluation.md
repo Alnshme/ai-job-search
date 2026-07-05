@@ -16,9 +16,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Python, Agentic AI, RAG, LLM Orchestration, Prompt Engineering, LangChain, FastAPI/Node.js/NestJS backend development, vector databases
+**Moderate match areas:** ReactJS/Next.js frontend, TypeScript, PostgreSQL/MongoDB, AWS/Azure/GCP infrastructure
+**Weak match areas:** Pure ML research / model training roles (not a target), roles requiring a formal ML/DS graduate degree, heavy customer-facing or account-management responsibilities
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -30,9 +30,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** AI Engineer / Applied AI Engineer / Generative AI Engineer roles building agentic systems, RAG pipelines, or LLM-powered product features
+**Moderate:** Full-stack or backend engineering roles (Python/Node.js/React)
+**Entry-level:** Frontend-only roles - skills are present (ReactJS, Next.js rated Expert) but not showcased in recent role bullets, which are backend/Gen AI-heavy
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -63,19 +63,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Grow deeper into Applied AI / Generative AI engineering, building production LLM-powered systems
+- Deepen expertise in agentic AI architectures (A2A, MCP) and RAG systems
+- Move toward roles with more architectural ownership over AI platform strategy
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+- Tasks that energize: Agentic AI system design, RAG/LLM pipeline engineering, fast experimentation and shipping, autonomous ownership of a technical problem
+- Tasks that drain: Customer-facing responsibilities, heavy account-management or support work
+- Non-task factors: Autonomy, fast-paced/experimentation culture, light-touch management
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Currently employed (Selling.com, since June 2025) - not urgent, can be selective. 30-day notice period.
+- **Flexibility**: Open to remote, hybrid, or on-site; willing to relocate internationally with visa sponsorship
+- **Professional development**: Wants to keep deepening Gen AI/agentic AI specialization rather than pivot into pure frontend or customer-facing tracks
 
 ### 6. Salary Benchmark (Optional)
 
